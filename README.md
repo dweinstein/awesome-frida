@@ -135,6 +135,7 @@ More info [here](http://www.frida.re/).
 * [Natalie Silvanovich, Google Project Zero - January 2022 - Zooming in on Zero-click Exploits](https://googleprojectzero.blogspot.com/2022/01/zooming-in-on-zero-click-exploits.html)
 * [BlackBerry - April 2021 - Malware analysis with dynamic binary instrumentation frameworks](https://blogs.blackberry.com/en/2021/04/malware-analysis-with-dynamic-binary-instrumentation-frameworks)
 * [Frida and Burp on a Rooted Android Emulator on Apple Silicon](https://jidr.ly/blog/frida-burp-android-emulator-apple-silicon/) - frida-server on an arm64 emulator, Burp's CA in the Android 14+ system store, and an OkHttp/network-security-config pinning bypass.
+* [8kSec - Advanced Frida Usage series](https://www.8ksec.io/advanced-frida-mobile/) - 10 parts: iOS crypto libs, XPC, locationd, root detection bypass, memory scanning, Stalker.
 
 
 <a name="community" />
